@@ -1,0 +1,175 @@
+a {
+    all: unset;
+    cursor: pointer;
+}
+
+
+@font-face {
+    font-family: "KTFMetro-Xarkiv";
+    src: url("../fonts/KTFMetro-Xarkiv.ttf");
+}
+
+@font-face {
+    font-family: "e-Ukraine-Light";
+    src: url("../fonts/e-Ukraine-Light.otf");
+}
+
+@font-face {
+    font-family: "e-Ukraine-Medium";
+    src: url("../fonts/e-Ukraine-Medium.otf");
+}
+
+@font-face {
+    font-family: "e-Ukraine-Bold";
+    src: url("../fonts/e-Ukraine-Bold.otf");
+}
+
+* button {
+    cursor: pointer;
+}
+
+body {
+    margin: 0px;
+    background-color: #E5E2DD;
+}
+
+.cat_scroll {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.title_block {
+    font-size: 50px;
+    font-family: "KTFMetro-Xarkiv";
+    background-color: #605B56;
+    color: #E5E2DD;
+    padding: 16px 24px 12px 24px;
+    border-radius: 50px;
+    margin: 0px;
+    text-align: center;
+}
+
+.cat_list,
+.cat_list_dark,
+.cat_list_on_cat_page {
+    display: grid;
+    gap: 25px;
+    align-items: start;
+    width: 100%;
+}
+
+.cat_list {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.cat_list_dark {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.cat_block_bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 16px;
+}
+
+.choose_cat_icon {
+    width: 50px;
+    height: 50px;
+}
+
+.cat_block,
+.cat_block_dark {
+    cursor: pointer;
+    border-radius: 15px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.cat_block {
+    background-color: #605B56;
+}
+
+.cat_block_dark {
+    background-color: #E5E2DD;
+}
+
+.cat_block p,
+.cat_block_dark p {
+    margin: 0px;
+}
+
+.cat_list_name,
+.cat_list_name_dark {
+    font-family: "e-Ukraine-Medium";
+    font-size: 24px;
+}
+
+.cat_list_name {
+    color: #E5E2DD;
+}
+
+.cat_list_name_dark {
+    color: #605B56;
+}
+
+.cat_list_description,
+.cat_list_description_dark {
+    font-family: "e-Ukraine-Light";
+    font-size: 16px;
+}
+
+.cat_list_description {
+    color: rgba(229, 226, 221, 0.8);
+}
+
+.cat_list_description_dark {
+    color: rgba(96, 91, 86, 0.8);
+}
+
+.cat_block_image {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+    border-radius: 15px;
+}
+
+.arrow_block,
+.arrow_block_dark {
+    display: flex;
+    gap: 25px;
+    padding: 25px;
+    border-radius: 50px;
+}
+
+.arrow_block {
+    background-color: #605B56;
+}
+
+.arrow_block_dark {
+    background-color: #E5E2DD;
+}
+
+.arrow_block img,
+.arrow_block_dark img {
+    cursor: pointer;
+    width: 24px;
+    height: 24px;
+}
+
+.photo_block_titles {
+    font-size: 50px;
+    font-family: "KTFMetro-Xarkiv";
+    color: #E5E2DD;
+    margin: 0px;
+    text-align: center;
+}
+
+.information_text {
+    font-family: "e-Ukraine-Light";
+    font-size: 20px;
+}

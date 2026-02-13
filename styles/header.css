@@ -1,0 +1,103 @@
+.main_header {
+    background-image: url('../media/hero_cat.jpg');
+
+    background-size: cover;
+    background-position: start;
+    background-repeat: no-repeat;
+
+    min-height: 95vh;
+
+    padding: 25px 80px 25px 80px;
+}
+
+.main_header p {
+    margin: 5px 0px 0px 0px;
+}
+
+.cat_page_header {
+    padding: 12px 80px 12px 80px;
+    background-color: #88847f;
+}
+
+.header_line_block {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo_block {
+    display: flex;
+    align-items: center;
+    font-size: 25px;
+    font-family: "KTFMetro-Xarkiv";
+}
+
+.logo_block img {
+    width: 25px;
+    height: 25px;
+    border-radius: 100%;
+    border-style: solid;
+    border-width: 3px;
+    border-color: black;
+    margin-right: 10px;
+}
+
+.header_buttons {
+    display: flex;
+    align-items: center;
+}
+
+.header_buttons button {
+    font-size: 15px;
+    font-family: "e-Ukraine-Bold";
+    border-radius: 25px;
+    border-style: none;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.support_button {
+    background-color: rgba(38, 33, 27, 0.4);
+    color: #E5E2DD;
+    margin-right: 12px;
+}
+
+.contacts_button {
+    background-color: rgba(229, 226, 221, 0.4);
+    color: #26211B;
+    margin-left: 12px;
+}
+
+.menu_buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 25px;
+    padding: 50px 0px;
+}
+
+.menu_buttons button {
+    background-color: rgba(229, 226, 221, 0.4);
+    color: #26211B;
+    border-radius: 50px;
+}
+
+.info_button {
+    font-size: 50px;
+    font-family: "KTFMetro-Xarkiv";
+    border: none;
+
+    padding: 26px 40px 18px 40px;
+
+    outline: 8px solid #26211B;
+    outline-offset: -16px;
+}
+
+.adopt_button {
+    font-size: 36px;
+    font-family: "e-Ukraine-Medium";
+    padding: 12px 24px;
+    border-style: none;
+}

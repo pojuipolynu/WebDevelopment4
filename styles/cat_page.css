@@ -1,0 +1,190 @@
+.main_cat_block {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 80px;
+    padding: 80px 80px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.cat_block_background {
+    width: 100%;
+    background-color: #605B56;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 15px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.cat_block_upper_part {
+    display: grid;
+    width: 100%;
+    grid-template-columns: 1fr 1fr;
+    align-items: stretch;
+}
+
+.cat_block_image_catpage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 15px 0 15px 0;
+}
+
+.cat_block_description {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 30px;
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+.cat_page_photos {
+    display: grid;
+    gap: 25px;
+    align-items: start;
+    width: 100%;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.cat_block_bottom_part {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+
+.cat_block_bottom_part {
+    width: 100%;
+}
+
+.adopt_cat_button,
+.sponsor_cat_button,
+.visit_cat_button {
+    color: #605B56;
+    font-size: 50px;
+    font-family: "e-Ukraine-Medium";
+    border: none;
+
+    padding: 26px;
+
+    outline: 8px solid #605B56;
+    outline-offset: -16px;
+    border-radius: 50px;
+    width: max-content;
+}
+
+.adopt_cat_button {
+    display: flex;
+    gap: 10px;
+    background-color: #E5E2DD;
+    align-items: center;
+}
+
+.sponsor_cat_button,
+.visit_cat_button {
+    background-color: rgba(229, 226, 221, 0.7);
+}
+
+.adopt_cat_button p {
+    margin: 0px;
+}
+
+.cat_statistics {
+    display: flex;
+    overflow: hidden;
+    box-sizing: border-box;
+    align-items: flex-start;
+    width: 100%;
+    gap: 15px;
+    /* padding-left: 40px; */
+}
+
+.cat_health_statistics,
+.cat_statistics_stat {
+    display: flex;
+    background-color: rgba(229, 226, 221, 0.7);
+    border-radius: 50px;
+    color: #605B56;
+    font-size: 20px;
+    font-family: "e-Ukraine-Medium";
+    overflow: hidden;
+    align-items: center;
+}
+
+.cat_statistics_stat p {
+    margin: 0px;
+}
+
+.cat_statistics_category {
+    background-color: #E5E2DD;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+}
+
+.cat_statistics_category_result,
+.cat_health_statistics {
+    padding: 20px;
+}
+
+.information_text {
+    color: #E5E2DD;
+}
+
+.bottom_block_buttons {
+    display: flex;
+    margin: 40px 0px;
+    gap: 40px;
+}
+
+.additional_information {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 80px;
+    width: 100%;
+    color: #605B56;
+    box-sizing: border-box;
+}
+
+.list_of_conditions {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    font-size: 20px;
+    font-family: "e-Ukraine-Light";
+    gap: 24px;
+}
+
+.cat_paw_icon {
+    width: 80px;
+    height: 80px;
+}
+
+.additional_information_title {
+    font-family: "KTFMetro-Xarkiv";
+    font-size: 50px;
+    text-align: center;
+}
+
+.cat_scroll {
+    margin: 80px;
+}
+
+.cat_list_on_cat_page {
+    grid-template-columns: repeat(3, 1fr);
+}

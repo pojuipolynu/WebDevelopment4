@@ -1,0 +1,141 @@
+.filter_page_section,
+.cat_subscribe {
+    padding: 60px 80px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.cat_subscribe {
+    align-items: center;
+    justify-content: center;
+    background-color: #605B56;
+}
+
+.subsribe_text_block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #E5E2DD
+}
+
+.filter_system {
+    background-color: #605B56;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    box-sizing: border-box;
+    border-radius: 15px;
+    padding: 40px 0px;
+}
+
+.list_of_filter_drop_downs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    width: 94%;
+}
+
+.filter_item_wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: rgba(229, 226, 221, 0.7);
+    border-radius: 50px;
+    overflow: hidden;
+}
+
+.filter_category {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    background-color: #E5E2DD;
+    color: #605B56;
+    font-family: "e-Ukraine-Medium";
+    font-size: 20px;
+    padding: 16px 0px;
+}
+
+.drop_down_filter {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    align-content: center;
+    text-align: center;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #605B56;
+    font-family: "e-Ukraine-Medium";
+    font-size: 20px;
+    cursor: pointer;
+    appearance: none;
+    padding: 0px 16px
+}
+
+.filter_title {
+    font-size: 50px;
+    font-family: "KTFMetro-Xarkiv";
+    background-color: rgba(229, 226, 221, 0.7);
+    color: #605B56;
+    padding: 16px 24px 12px 24px;
+    border-radius: 50px;
+    margin: 0px;
+}
+
+.filter_buttons {
+    display: flex;
+    gap: 40px;
+}
+
+.cancel_filter,
+.apply_filter {
+    color: #605B56;
+    font-size: 32px;
+    font-family: "e-Ukraine-Medium";
+    border: none;
+
+    padding: 26px;
+
+    outline: 8px solid #605B56;
+    outline-offset: -16px;
+    border-radius: 50px;
+    width: max-content;
+
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}
+
+.apply_filter {
+    background-color: #E5E2DD;
+}
+
+.cancel_filter {
+    background-color: rgba(229, 226, 221, 0.7);
+}
+
+.cancel_filter p,
+.apply_filter p {
+    margin: 0px;
+}
+
+.filter_buttons img {
+    height: 32px;
+    width: 32px;
+}
+
+.filter_result {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 40px;
+}

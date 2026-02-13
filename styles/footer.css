@@ -1,0 +1,103 @@
+.main_footer,
+.filter_page_footer {
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+}
+
+.main_footer {
+    background-color: #605B56;
+}
+
+.filter_page_footer {
+    background-color: #E5E2DD;
+}
+
+.main_footer section,
+.filter_page_footer section {
+    width: 100%;
+    padding: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.footer_list,
+.filter_page_footer_list {
+    flex: 3;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    list-style: none;
+    margin: 0px;
+    padding: 0px;
+}
+
+.socmed {
+    flex: 1;
+    width: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+}
+
+.footer_list,
+.socmed {
+    color: #E5E2DD;
+}
+
+.filter_page_footer_list,
+.socmed_title_footer {
+    color: #605B56;
+}
+
+.footer_list li,
+.filter_page_footer_list li {
+    cursor: pointer;
+    font-size: 16px;
+    font-family: "e-Ukraine-Medium";
+    padding: 8px 0px;
+}
+
+
+.socmed_title,
+.socmed_title_footer {
+    margin: 0;
+    font-size: 20px;
+    font-family: "e-Ukraine-Bold";
+    padding-bottom: 16px;
+    text-align: center;
+}
+
+.socmed_icons {
+    display: flex;
+    gap: 15px;
+}
+
+.socmed_icons img {
+    width: 60px;
+    height: 60px;
+    cursor: pointer;
+}
+
+.cards_icon {
+    padding-top: 24px;
+    width: 194px;
+    height: 46px;
+}
+
+@media screen and (max-width: 1140px) {
+
+    .main_footer section,
+    .filter_page_footer section {
+
+        padding: 48px;
+    }
+
+    .footer_list,
+    .filter_page_footer_list {
+        flex: 2;
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
